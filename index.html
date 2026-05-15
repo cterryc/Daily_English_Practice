@@ -319,7 +319,7 @@
       </div>
     </section>
 
-    <!-- Steps Grid -->
+    <!-- Steps Grid (Pasos 1 a 4) -->
     <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-16" aria-label="Pasos del método">
       <template x-for="step in steps" :key="step.id">
         <article @click="openModal(step)"
@@ -350,6 +350,58 @@
         </article>
       </template>
     </main>
+
+    <!-- Bloque independiente: Repetición Diaria -->
+    <section class="glass-dark rounded-3xl p-8 md:p-10 mb-16 shadow-2xl" aria-labelledby="repeticion-heading">
+      <div class="flex items-start gap-4 mb-8">
+        <div class="w-12 h-12 rounded-xl bg-violet-500/15 flex items-center justify-center text-2xl shrink-0">
+          🔄
+        </div>
+        <div>
+          <h2 id="repeticion-heading" class="text-2xl font-bold text-white">Repetición Diaria (Al día siguiente)</h2>
+          <p class="text-sm text-slate-400 mt-1">Este no es un paso activo, es la estrategia para el día siguiente.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Col 1: Qué hacer -->
+        <div class="space-y-4">
+          <h3 class="text-lg font-bold text-white border-b border-white/10 pb-2">Qué hacer</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Al día siguiente, <strong class="text-white font-medium">NO
+              cambies inmediatamente de escena</strong>.</p>
+          <p class="text-sm text-slate-300 leading-relaxed">Debes repetir:</p>
+          <ul class="text-sm text-slate-300 list-disc list-inside space-y-1 ml-2">
+            <li>La misma escena.</li>
+            <li>El mismo audio.</li>
+            <li>Las mismas frases.</li>
+          </ul>
+        </div>
+
+        <!-- Col 2: Señales de progreso -->
+        <div class="space-y-4">
+          <h3 class="text-lg font-bold text-white border-b border-white/10 pb-2">Señal de progreso</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Sabes que funcionó cuando:</p>
+          <ul class="text-sm text-slate-300 list-disc list-inside space-y-1 ml-2">
+            <li>Entiendes más rápido.</li>
+            <li>Reconoces frases automáticamente.</li>
+            <li>Puedes repetir sin esfuerzo.</li>
+            <li>Empiezas a pensar algunas cosas en inglés.</li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Cuándo cambiar -->
+        <div class="space-y-4">
+          <h3 class="text-lg font-bold text-white border-b border-white/10 pb-2">Cuándo cambiar de escena</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">Cambia SOLO cuando:</p>
+          <ul class="text-sm text-slate-300 list-disc list-inside space-y-1 ml-2">
+            <li>Entiendas casi todo.</li>
+            <li>Puedas repetir fluidamente.</li>
+            <li>El audio ya no se sienta difícil.</li>
+          </ul>
+          <p class="text-xs text-violet-400 font-medium mt-2">La constancia diaria gana.</p>
+        </div>
+      </div>
+    </section>
 
     <!-- General Tips -->
     <section class="glass-dark rounded-3xl p-8 md:p-10 mb-16 shadow-2xl" aria-labelledby="consejos-heading">
@@ -559,88 +611,92 @@
           }
         },
 
-        steps: [{
-          id: 1,
-          title: 'Paso 1',
-          subtitle: 'Escucha sin subtítulos',
-          duration: '5–10 min',
-          maxMin: 10,
-          icon: '🎧',
-          color: 'sky',
-          gradient: 'from-sky-400 to-sky-300',
-          glowGradient: 'from-sky-500/8 to-transparent',
-          bgBadge: 'bg-sky-500/15',
-          textBadge: 'text-sky-300',
-          dotColor: 'sky-400',
-          details: [
-            'Elige una escena corta (30s - 1m).',
-            'Escucha SIN subtítulos.',
-            'Intenta entender la situación, emociones y palabras conocidas.',
-            'NO pauses cada segundo.',
-            'NO intentes entender absolutamente todo. Acostumbra a tu cerebro al inglés real.'
-          ]
-        }, {
-          id: 2,
-          title: 'Paso 2',
-          subtitle: 'Escucha con subtítulos en inglés',
-          duration: '10 min',
-          maxMin: 10,
-          icon: '💬',
-          color: 'amber',
-          gradient: 'from-amber-400 to-amber-300',
-          glowGradient: 'from-amber-500/8 to-transparent',
-          bgBadge: 'bg-amber-500/15',
-          textBadge: 'text-amber-300',
-          dotColor: 'amber-400',
-          details: [
-            'Activa subtítulos en inglés.',
-            'Escucha nuevamente la misma escena.',
-            'Identifica frases frecuentes, expresiones, pronunciación y contracciones.',
-            'Ejemplo: "What are you up to?" → Entiende el significado completo ("¿Qué haces?").',
-            'NO analices palabra por palabra.'
-          ]
-        }, {
-          id: 3,
-          title: 'Paso 3',
-          subtitle: 'Shadowing activo',
-          duration: '15–20 min',
-          maxMin: 20,
-          icon: '🗣️',
-          color: 'violet',
-          gradient: 'from-violet-400 to-violet-300',
-          glowGradient: 'from-violet-500/8 to-transparent',
-          bgBadge: 'bg-violet-500/15',
-          textBadge: 'text-violet-300',
-          dotColor: 'violet-400',
-          details: [
-            'La parte más importante del método.',
-            'Escucha una frase y repítela inmediatamente.',
-            'Imita pronunciación, ritmo, pausas y emoción.',
-            'Pausa el video, repite, intenta sonar igual al personaje, corrige y repite.',
-            'NO hables lento, no leas como robot.',
-            'Copia la musicalidad del inglés real (gonna, wanna, gotta, contracciones).'
-          ]
-        }, {
-          id: 4,
-          title: 'Paso 4',
-          subtitle: 'Repetición diaria',
-          duration: '15 min',
-          maxMin: 15,
-          icon: '🔄',
-          color: 'emerald',
-          gradient: 'from-emerald-400 to-emerald-300',
-          glowGradient: 'from-emerald-500/8 to-transparent',
-          bgBadge: 'bg-emerald-500/15',
-          textBadge: 'text-emerald-300',
-          dotColor: 'emerald-400',
-          details: [
-            'Al día siguiente, NO cambies de escena inmediatamente.',
-            'Repite la misma escena, audio y frases.',
-            'Señal de progreso: entiendes más rápido, frases automáticas, piensas en inglés.',
-            'Cambia SOLO cuando entiendas casi todo y repitas fluido.',
-            'La constancia diaria es más importante que estudiar muchas horas un solo día.'
-          ]
-        }],
+        steps: [
+          {
+            id: 1,
+            title: 'Paso 1',
+            subtitle: 'Escucha sin subtítulos',
+            duration: '5–10 min',
+            maxMin: 10,
+            icon: '🎧',
+            color: 'sky',
+            gradient: 'from-sky-400 to-sky-300',
+            glowGradient: 'from-sky-500/8 to-transparent',
+            bgBadge: 'bg-sky-500/15',
+            textBadge: 'text-sky-300',
+            dotColor: 'sky-400',
+            details: [
+              'Elige una escena corta (30s - 1m).',
+              'Escucha SIN subtítulos.',
+              'Intenta entender la situación, emociones y palabras conocidas.',
+              'NO pauses cada segundo.',
+              'NO intentes entender absolutamente todo. Acostumbra a tu cerebro al inglés real.'
+            ]
+          },
+          {
+            id: 2,
+            title: 'Paso 2',
+            subtitle: 'Escucha con subtítulos en inglés',
+            duration: '10 min',
+            maxMin: 10,
+            icon: '💬',
+            color: 'amber',
+            gradient: 'from-amber-400 to-amber-300',
+            glowGradient: 'from-amber-500/8 to-transparent',
+            bgBadge: 'bg-amber-500/15',
+            textBadge: 'text-amber-300',
+            dotColor: 'amber-400',
+            details: [
+              'Activa subtítulos en inglés.',
+              'Escucha nuevamente la misma escena.',
+              'Identifica frases frecuentes, expresiones, pronunciación y contracciones.',
+              'Ejemplo: "What are you up to?" → Entiende el significado completo ("¿Qué haces?").',
+              'NO analices palabra por palabra.'
+            ]
+          },
+          {
+            id: 3,
+            title: 'Paso 3',
+            subtitle: 'Shadowing activo — Con subtítulos',
+            duration: '10 min',
+            maxMin: 10,
+            icon: '🗣️',
+            color: 'violet',
+            gradient: 'from-violet-400 to-violet-300',
+            glowGradient: 'from-violet-500/8 to-transparent',
+            bgBadge: 'bg-violet-500/15',
+            textBadge: 'text-violet-300',
+            dotColor: 'violet-400',
+            details: [
+              'Reproduce una frase corta.',
+              'Pausa y repite imitando al personaje (pronunciación, ritmo).',
+              'Vuelve a escuchar, corrige y repite varias veces.',
+              'Objetivo: asociar sonido y texto, imitar correctamente.',
+              'Mantén los subtítulos visibles como apoyo.'
+            ]
+          },
+          {
+            id: 4,
+            title: 'Paso 4',
+            subtitle: 'Shadowing activo — Sin subtítulos',
+            duration: '10 min',
+            maxMin: 10,
+            icon: '🎙️',
+            color: 'emerald',
+            gradient: 'from-emerald-400 to-emerald-300',
+            glowGradient: 'from-emerald-500/8 to-transparent',
+            bgBadge: 'bg-emerald-500/15',
+            textBadge: 'text-emerald-300',
+            dotColor: 'emerald-400',
+            details: [
+              'Reproduce la misma escena sin mirar el texto.',
+              'Intenta repetir inmediatamente, aunque no salga perfecto.',
+              'Enfócate en copiar el sonido y el ritmo.',
+              'Objetivo: entrenar comprensión auditiva real.',
+              'Automatizar reconocimiento de sonidos sin depender del texto.'
+            ]
+          }
+        ],
 
         openModal(step) {
           this.activeStep = step;
