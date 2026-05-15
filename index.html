@@ -4,7 +4,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daily English Practice — Input Comprensible + Shadowing</title>
+
+  <!-- === SEO PRIMARIO === -->
+  <title>Daily English Practice — Input Comprensible + Shadowing | Método Diario</title>
+  <meta name="description"
+    content="Método diario para aprender inglés con input comprensible y shadowing. Escucha, comprende, imita y repite. Deja de traducir y empieza a pensar en inglés.">
+  <meta name="keywords"
+    content="aprender inglés, input comprensible, shadowing, práctica diaria inglés, método inglés, listening inglés, pronunciación inglés, fluidez inglés">
+  <meta name="author" content="Daily English">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://daily-english-practice.pages.dev/">
+
+  <!-- === OPEN GRAPH (Facebook, LinkedIn, WhatsApp, etc.) === -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Daily English Practice">
+  <meta property="og:title" content="Daily English Practice — Input Comprensible + Shadowing | Método Diario">
+  <meta property="og:description"
+    content="Deja de memorizar reglas. Aprende inglés con input comprensible y shadowing: escucha, comprende, imita y repite. Constancia diaria de 30-45 minutos.">
+  <meta property="og:url" content="https://daily-english-practice.pages.dev/">
+  <meta property="og:image" content="/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daily English Practice - Método de input comprensible y shadowing">
+  <meta property="og:image:type" content="image/jpeg">
+
+  <!-- === TWITTER CARD === -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@dailyengpractice">
+  <meta name="twitter:creator" content="@dailyengpractice">
+  <meta name="twitter:title" content="Daily English Practice — Input Comprensible + Shadowing">
+  <meta name="twitter:description"
+    content="Deja de traducir mentalmente. Método diario: escucha, comprende, imita y repite. Shadowing para fluidez real en inglés.">
+  <meta name="twitter:image" content="/assets/images/og-image.png">
+  <meta name="twitter:image:alt" content="Interfaz del método Daily English Practice con pasos de shadowing">
+
+  <!-- === META MÓVIL / PWA === -->
+  <meta name="theme-color" content="#0f172a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Daily EN Practice">
+
+  <!-- === FAVICON (referencia) === -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>">
+
+  <!-- === TAILWIND + FUENTES === -->
   <script src="https://cdn.tailwindcss.com">
   </script>
   <script>
@@ -44,6 +90,33 @@
   <link href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.8/index.min.css" rel="stylesheet">
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.13.3/dist/cdn.min.js">
   </script>
+
+  <!-- === DATOS ESTRUCTURADOS (Schema.org) === -->
+  <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Daily English Practice",
+            "description": "Método diario para aprender inglés con input comprensible y shadowing.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "url": "https://daily-english-practice.pages.dev/",
+            "image": "/assets/images/og-image.png",
+            "author": {
+                "@type": "Organization",
+                "name": "Daily English Practice"
+            },
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "EUR"
+            },
+            "educationalUse": "Self-study English practice",
+            "learningResourceType": "Exercise",
+            "teaches": "English listening and speaking fluency"
+        }
+    </script>
+
   <style>
     body {
       font-family: 'Inter', system-ui, sans-serif;
@@ -103,7 +176,6 @@
       }
     }
 
-    /* Custom scrollbar for dark theme */
     ::-webkit-scrollbar {
       width: 5px;
     }
@@ -122,12 +194,10 @@
       background: rgba(148, 163, 184, 0.4);
     }
 
-    /* Glow ring on timer */
     .timer-glow {
       filter: drop-shadow(0 0 18px rgba(139, 92, 246, 0.3));
     }
 
-    /* Pulse dot animation */
     @keyframes softPulse {
 
       0%,
@@ -146,7 +216,6 @@
       animation: softPulse 2.5s ease-in-out infinite;
     }
 
-    /* Step accent bar shimmer */
     .shimmer-bar {
       position: relative;
       overflow: hidden;
@@ -171,13 +240,19 @@
 
 <body class="text-slate-200 selection:bg-violet-500/40 selection:text-white">
 
-  <div class="max-w-5xl mx-auto px-4 py-12 md:py-16 lg:py-20" x-data="englishApp()" x-init="init()">
+  <!-- Saltar navegación (accesibilidad) -->
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-violet-600 focus:text-white focus:rounded-lg focus:outline-none">
+    Saltar al contenido principal
+  </a>
+
+  <div class="max-w-5xl mx-auto px-4 py-12 md:py-16 lg:py-20" x-data="englishApp()" x-init="init()" id="main-content">
 
     <!-- Header -->
-    <header class="text-center mb-14 space-y-5">
+    <header class="text-center mb-14 space-y-5" role="banner">
       <div
         class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-violet-500/15 border border-violet-500/20 text-violet-300 text-sm font-semibold mb-2 tracking-wide">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-soft-pulse"></span>
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-soft-pulse" aria-hidden="true"></span>
         Método Diario
       </div>
       <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-white">
@@ -191,55 +266,53 @@
     </header>
 
     <!-- Objetivo del Método -->
-    <section class="glass-dark rounded-3xl p-8 md:p-10 mb-16 shadow-2xl">
+    <section class="glass-dark rounded-3xl p-8 md:p-10 mb-16 shadow-2xl" aria-labelledby="objetivo-heading">
       <div class="max-w-4xl mx-auto">
-        <h2 class="text-2xl font-bold text-white mb-6 flex items-center justify-center md:justify-start gap-3">
-          <span class="text-3xl">🎯</span> Objetivo del método
+        <h2 id="objetivo-heading"
+          class="text-2xl font-bold text-white mb-6 flex items-center justify-center md:justify-start gap-3">
+          <span class="text-3xl" aria-hidden="true">🎯</span> Objetivo del método
         </h2>
         <p class="text-lg text-slate-300 mb-8 font-medium text-center md:text-left leading-relaxed">
-          El objetivo <span class="text-white font-semibold">NO</span> es memorizar reglas ni palabras aisladas.
+          El objetivo <strong class="text-white font-semibold">NO</strong> es memorizar reglas ni palabras aisladas.
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="bg-emerald-500/8 rounded-2xl p-6 border border-emerald-500/15">
             <h3 class="text-emerald-300 font-bold mb-4 flex items-center gap-2 text-sm uppercase tracking-wider">
-              <span class="w-6 h-6 rounded-lg bg-emerald-500/20 flex items-center justify-center text-xs">✓</span>
+              <span class="w-6 h-6 rounded-lg bg-emerald-500/20 flex items-center justify-center text-xs"
+                aria-hidden="true">✓</span>
               El objetivo es:
             </h3>
-            <ul class="space-y-3 text-slate-300">
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"></span><span>Entender inglés en
-                  <strong class="text-white font-medium">tiempo real</strong></span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"></span><span>Dejar de traducir
-                  mentalmente</span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"></span><span>Automatizar
-                  estructuras</span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"></span><span>Mejorar
-                  pronunciación</span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"></span><span>Desarrollar fluidez
-                  natural</span></li>
+            <ul class="space-y-3 text-slate-300" role="list">
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Entender inglés en <strong class="text-white font-medium">tiempo
+                    real</strong></span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Dejar de traducir mentalmente</span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Automatizar estructuras</span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Mejorar pronunciación</span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Desarrollar fluidez natural</span></li>
             </ul>
           </div>
 
           <div class="bg-violet-500/8 rounded-2xl p-6 border border-violet-500/15">
             <h3 class="text-violet-300 font-bold mb-4 flex items-center gap-2 text-sm uppercase tracking-wider">
-              <span class="w-6 h-6 rounded-lg bg-violet-500/20 flex items-center justify-center text-xs">★</span>
+              <span class="w-6 h-6 rounded-lg bg-violet-500/20 flex items-center justify-center text-xs"
+                aria-hidden="true">★</span>
               Este método se basa en:
             </h3>
-            <ul class="space-y-3 text-slate-300">
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"></span><span>Escuchar</span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"></span><span>Comprender</span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"></span><span>Imitar</span></li>
-              <li class="flex items-start gap-2.5"><span
-                  class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"></span><span>Repetir diariamente</span>
-              </li>
+            <ul class="space-y-3 text-slate-300" role="list">
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Escuchar</span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Comprender</span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Imitar</span></li>
+              <li class="flex items-start gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-violet-400 mt-2.5 shrink-0"
+                  aria-hidden="true"></span><span>Repetir diariamente</span></li>
             </ul>
           </div>
         </div>
@@ -247,14 +320,13 @@
     </section>
 
     <!-- Steps Grid -->
-    <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+    <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-16" aria-label="Pasos del método">
       <template x-for="step in steps" :key="step.id">
-        <div @click="openModal(step)"
-          class="glass-card rounded-2xl p-6 cursor-pointer card-hover relative overflow-hidden group">
-          <!-- Accent top bar with shimmer -->
+        <article @click="openModal(step)"
+          class="glass-card rounded-2xl p-6 cursor-pointer card-hover relative overflow-hidden group" role="button"
+          :aria-label="`Abrir ${step.title}: ${step.subtitle}`" tabindex="0" @keydown.enter="openModal(step)"
+          @keydown.space.prevent="openModal(step)">
           <div class="absolute top-0 left-0 w-full h-1 shimmer-bar" :class="`bg-gradient-to-r ${step.gradient}`"></div>
-
-          <!-- Glow on hover -->
           <div
             class="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"
             :class="`bg-gradient-to-b ${step.glowGradient}`"></div>
@@ -262,32 +334,33 @@
           <div class="flex flex-col items-start h-full relative z-10">
             <div class="w-12 h-12 rounded-xl flex items-center justify-center text-2xl mb-4 transition-all duration-300"
               :class="`${step.bgBadge} ${step.textBadge} group-hover:scale-110 group-hover:shadow-lg`">
-              <span x-text="step.icon"></span>
+              <span x-text="step.icon" aria-hidden="true"></span>
             </div>
             <div class="text-xs font-bold uppercase tracking-widest text-slate-500 mb-1" x-text="step.title"></div>
             <h3 class="text-lg font-bold text-white mb-2 leading-tight" x-text="step.subtitle"></h3>
             <div class="mt-auto pt-4 flex items-center gap-2 text-sm font-medium text-slate-400">
-              <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                   d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
               </svg>
               <span x-text="step.duration"></span>
             </div>
           </div>
-        </div>
+        </article>
       </template>
     </main>
 
     <!-- General Tips -->
-    <section class="glass-dark rounded-3xl p-8 md:p-10 mb-16 shadow-2xl">
-      <h2 class="text-xl font-bold text-white mb-6 flex items-center gap-2">
-        <span class="text-2xl">📋</span> Reglas y Consejos Generales
+    <section class="glass-dark rounded-3xl p-8 md:p-10 mb-16 shadow-2xl" aria-labelledby="consejos-heading">
+      <h2 id="consejos-heading" class="text-xl font-bold text-white mb-6 flex items-center gap-2">
+        <span class="text-2xl" aria-hidden="true">📋</span> Reglas y Consejos Generales
       </h2>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-slate-300 text-sm">
         <div class="flex gap-3 p-4 rounded-xl bg-rose-500/5 border border-rose-500/10">
           <div
-            class="w-9 h-9 rounded-full bg-rose-500/15 flex items-center justify-center text-rose-400 shrink-0 text-lg">
-            ✕</div>
+            class="w-9 h-9 rounded-full bg-rose-500/15 flex items-center justify-center text-rose-400 shrink-0 text-lg"
+            aria-hidden="true">✕</div>
           <div>
             <p class="font-semibold text-white mb-1">NO memorizar listas</p>
             <p class="text-slate-400 leading-relaxed">Evita aprender 100 palabras por día fuera de contexto.</p>
@@ -295,8 +368,8 @@
         </div>
         <div class="flex gap-3 p-4 rounded-xl bg-amber-500/5 border border-amber-500/10">
           <div
-            class="w-9 h-9 rounded-full bg-amber-500/15 flex items-center justify-center text-amber-400 shrink-0 text-lg">
-            ✕</div>
+            class="w-9 h-9 rounded-full bg-amber-500/15 flex items-center justify-center text-amber-400 shrink-0 text-lg"
+            aria-hidden="true">✕</div>
           <div>
             <p class="font-semibold text-white mb-1">NO traducir mentalmente</p>
             <p class="text-slate-400 leading-relaxed">Conecta directamente: Inglés → Significado.</p>
@@ -305,8 +378,8 @@
         </div>
         <div class="flex gap-3 p-4 rounded-xl bg-emerald-500/5 border border-emerald-500/10">
           <div
-            class="w-9 h-9 rounded-full bg-emerald-500/15 flex items-center justify-center text-emerald-400 shrink-0 text-lg">
-            ✓</div>
+            class="w-9 h-9 rounded-full bg-emerald-500/15 flex items-center justify-center text-emerald-400 shrink-0 text-lg"
+            aria-hidden="true">✓</div>
           <div>
             <p class="font-semibold text-white mb-1">Constancia Diaria</p>
             <p class="text-slate-400 leading-relaxed">Mínimo 30 min · Recomendado 45 min. La constancia gana.</p>
@@ -317,18 +390,17 @@
 
     <!-- Modal Overlay -->
     <template x-if="activeStep">
-      <div class="fixed inset-0 z-50 flex items-center justify-center px-4" x-cloak>
-        <!-- Backdrop -->
-        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm transition-opacity" @click="closeModal()"></div>
+      <div class="fixed inset-0 z-50 flex items-center justify-center px-4" x-cloak role="dialog" aria-modal="true"
+        :aria-label="`Detalle de ${activeStep.title}`">
+        <div class="absolute inset-0 bg-black/70 backdrop-blur-sm transition-opacity" @click="closeModal()"
+          aria-hidden="true"></div>
 
-        <!-- Modal Content -->
         <div
           class="glass-modal relative w-full max-w-2xl rounded-3xl shadow-2xl overflow-hidden modal-enter max-h-[90vh] flex flex-col">
-          <!-- Modal Header -->
           <div class="p-6 border-b border-white/5 flex items-center justify-between shrink-0 bg-white/[0.02]">
             <div class="flex items-center gap-3">
               <div class="w-11 h-11 rounded-xl flex items-center justify-center text-xl transition-all"
-                :class="`${activeStep.bgBadge} ${activeStep.textBadge}`">
+                :class="`${activeStep.bgBadge} ${activeStep.textBadge}`" aria-hidden="true">
                 <span x-text="activeStep.icon"></span>
               </div>
               <div>
@@ -337,21 +409,22 @@
               </div>
             </div>
             <button @click="closeModal()"
-              class="w-9 h-9 rounded-full hover:bg-white/10 flex items-center justify-center transition-colors text-slate-400 hover:text-white">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              class="w-9 h-9 rounded-full hover:bg-white/10 flex items-center justify-center transition-colors text-slate-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+              aria-label="Cerrar ventana">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
               </svg>
             </button>
           </div>
 
-          <!-- Modal Body -->
           <div class="p-6 overflow-y-auto">
-            <!-- Details List -->
-            <div class="mb-8 space-y-2.5">
+            <div class="mb-8 space-y-2.5" role="list">
               <template x-for="(detail, index) in activeStep.details" :key="index">
                 <div
-                  class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.02] hover:bg-white/[0.04] transition-colors border border-white/[0.03]">
-                  <div class="mt-1 w-1.5 h-1.5 rounded-full shrink-0" :class="`bg-${activeStep.dotColor}`"></div>
+                  class="flex items-start gap-3 p-3.5 rounded-xl bg-white/[0.02] hover:bg-white/[0.04] transition-colors border border-white/[0.03]"
+                  role="listitem">
+                  <div class="mt-1 w-1.5 h-1.5 rounded-full shrink-0" :class="`bg-${activeStep.dotColor}`"
+                    aria-hidden="true"></div>
                   <p class="text-slate-300 text-sm leading-relaxed" x-text="detail"></p>
                 </div>
               </template>
@@ -360,9 +433,8 @@
             <!-- Timer Component -->
             <div
               class="bg-white/[0.03] rounded-2xl border border-white/5 p-6 flex flex-col md:flex-row items-center gap-7">
-              <!-- Timer Circle -->
               <div class="relative shrink-0 group timer-glow">
-                <svg class="w-36 h-36 transform -rotate-90" viewBox="0 0 120 120">
+                <svg class="w-36 h-36 transform -rotate-90" viewBox="0 0 120 120" aria-hidden="true">
                   <circle class="text-white/5" stroke-width="7" stroke="currentColor" fill="transparent" r="52" cx="60"
                     cy="60" />
                   <circle class="transition-all duration-1000 ease-linear"
@@ -371,28 +443,27 @@
                     :stroke-dasharray="326.72" :stroke-dashoffset="326.72 - (326.72 * timer.progress / 100)" />
                 </svg>
                 <div class="absolute inset-0 flex flex-col items-center justify-center">
-                  <span class="text-3xl font-bold font-mono text-white tracking-tight"
-                    x-text="timer.formattedTime"></span>
+                  <span class="text-3xl font-bold font-mono text-white tracking-tight" x-text="timer.formattedTime"
+                    aria-live="polite"></span>
                   <span class="text-xs text-slate-500 uppercase font-semibold tracking-wider mt-1">Restante</span>
                 </div>
               </div>
 
-              <!-- Controls -->
               <div class="flex flex-col items-center md:items-start gap-5 w-full">
                 <div class="flex items-center gap-4">
-                  <!-- Play/Pause -->
                   <button @click="timer.toggle()"
                     class="w-14 h-14 rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl transition-all active:scale-95 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-slate-900"
-                    :class="timer.isRunning ? 'bg-slate-600 text-white hover:bg-slate-500 focus:ring-slate-400' : 'bg-violet-600 text-white hover:bg-violet-500 focus:ring-violet-400'">
+                    :class="timer.isRunning ? 'bg-slate-600 text-white hover:bg-slate-500 focus:ring-slate-400' : 'bg-violet-600 text-white hover:bg-violet-500 focus:ring-violet-400'"
+                    :aria-label="timer.isRunning ? 'Pausar temporizador' : 'Iniciar temporizador'">
                     <template x-if="timer.isRunning">
-                      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                         <path fill-rule="evenodd"
                           d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zM7 8a1 1 0 012 0v4a1 1 0 11-2 0V8zm5-1a1 1 0 00-1 1v4a1 1 0 102 0V8a1 1 0 00-1-1z"
                           clip-rule="evenodd" />
                       </svg>
                     </template>
                     <template x-if="!timer.isRunning">
-                      <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 20 20">
+                      <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
                         <path fill-rule="evenodd"
                           d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"
                           clip-rule="evenodd" />
@@ -400,11 +471,10 @@
                     </template>
                   </button>
 
-                  <!-- Reset -->
                   <button @click="timer.reset()"
-                    class="w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition-colors focus:outline-none border border-white/5"
+                    class="w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white flex items-center justify-center transition-colors focus:outline-none focus:ring-2 focus:ring-violet-500 border border-white/5"
                     aria-label="Reiniciar temporizador">
-                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                         d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
                     </svg>
